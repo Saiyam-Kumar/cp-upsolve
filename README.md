@@ -27,7 +27,7 @@ cp-upsolve/
 
 | Section | What to write |
 |---|---|
-| 🔗 **Problem link** | URL of the original problem |
+| 🔗 **Problem** | Given Original problem |
 | 📖 **Summary** | The problem in my own words |
 | 🧱 **Why I got stuck** | What I missed during the contest |
 | 💡 **Key idea** | The insight that solves it |
