@@ -1,14 +1,20 @@
+<div align="center">
+
 # CP Upsolve
 
-Solutions to competitive programming problems I couldn't solve during contests, solved and understood afterwards.
+**The problems that beat me in contests, solved and understood afterwards.**
 
-## Platforms
-- AtCoder
-- CodeChef
-- Codeforces
-- LeetCode
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Saiyam_Kumar/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Saiyam_Kumar.)
+[![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=for-the-badge)](https://atcoder.jp/users/Saiyam_Kumar)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/saiyam_kumar.)
 
-## Structure
+</div>
+
+---
+
+## 📂 Repository Structure
+
 ```
 cp-upsolve/
 ├── Atcoder/
@@ -17,15 +23,27 @@ cp-upsolve/
 └── Leetcode/
 ```
 
-## Template for Problem.md
-- Problem link
-- Summary in my own words
-- Why I got stuck
-- Key idea
-- Time and space complexity
+## 📝 Template for `Problem.md`
 
-## Upsolving Rules
-1. Try again on my own before reading the editorial.
-2. Write the code myself.
-3. Get it accepted before adding it here.
-4. Revisit old problems before the next contest.
+| Section | What to write |
+|---|---|
+| 🔗 **Problem link** | URL of the original problem |
+| 📖 **Summary** | The problem in my own words |
+| 🧱 **Why I got stuck** | What I missed during the contest |
+| 💡 **Key idea** | The insight that solves it |
+| ⏱️ **Complexity** | Time and space |
+
+## 🎯 Upsolving Rules
+
+1. **Try again on my own** before reading the editorial.
+2. **Write the code myself.**
+3. **Get it accepted** before adding it here.
+4. **Revisit old problems** before the next contest.
+
+---
+
+<div align="center">
+
+*Every unsolved problem is the next one to learn from.* ✨
+
+</div>
