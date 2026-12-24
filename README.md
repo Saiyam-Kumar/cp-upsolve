@@ -33,6 +33,13 @@ cp-upsolve/
 | 💡 **Key idea** | The insight that solves it |
 | ⏱️ **Complexity** | Time and space |
 
+## 💻 Solution File
+
+- Every problem includes a separate `Solution.cpp` file.
+- Solutions are written in C++.
+- Code is tested and accepted before being added to the repository.
+- The implementation is kept alongside its corresponding `Problem.md` for easy reference.
+
 ## 🎯 Upsolving Rules
 
 1. **Try again on my own** before reading the editorial.
